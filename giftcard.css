@@ -1,0 +1,464 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+
+
+}
+
+body {
+    margin: 0;
+    background: white;
+    padding-left: 5px;
+
+}
+
+/* NAVBAR */
+.amazon-navbar {
+    height: 60px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 0 10px;
+}
+
+.nav-logo {
+    height: 50px;
+    width: 113px;
+}
+
+.logo {
+    height: 50px;
+    width: 100%;
+    background-image: url(/gift-card-images/cartify.png);
+    
+      background-size: contain;
+   background-repeat: no-repeat;
+   
+   background-position: center;
+
+
+
+}
+
+.hover-border {
+    border: 1.5px solid transparent;
+}
+
+.hover-border:hover {
+    border: 1.5px solid white;
+}
+
+/* BOX2 */
+
+
+
+.add-first {
+    font-size: 12px;
+    color: #cccccc;
+    margin-left: 21px;
+}
+
+.nav-address p {
+    margin: 0;
+}
+
+.add-second {
+    color: #ffffff;
+    font-size: 14px;
+    margin-left: 2px;
+}
+
+
+.add-icon {
+    display: flex;
+    align-items: center;
+
+}
+
+/* BOX3 */
+
+.nav-search {
+    display: flex;
+    flex: 1;
+    max-width: 700px;
+    min-width: 200px;
+    height: 40px;
+    border-radius: 4px;
+    justify-content: space-evenly;
+
+
+}
+
+.nav-address p,
+.nav-sign p {
+    margin: 0;
+}
+
+.search-select {
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border: none;
+    background-color: #E6E6E6;
+    width: 45px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.search-input {
+    width: 100%;
+    font-size: 14px;
+    border: none;
+    padding: 10px;
+}
+
+.search-icon {
+    width: 45px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    background-color: #febd68;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+
+/* BOX4 */
+.nav-second {
+
+    font-size: 12px;
+    font-weight: bold;
+
+
+}
+
+.nav-search:hover {
+
+    border: 2.5px solid rgba(252, 153, 5, 0.849);
+}
+
+.nav-cart i {
+    font-size: 30px;
+}
+
+.nav-cart {
+    font-size: 17px;
+    font-weight: 700;
+}
+
+/* NAVBAR PANEL */
+
+.nav-panel {
+    height: 40px;
+    background-color: #232f3e;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-left: 20px;
+}
+
+.menu-icon i {
+    width: 17px;
+    height: 15px;
+    font-size: 18px;
+
+}
+
+.panel-text {
+    font-weight: bolder;
+    font-size: 14px
+}
+
+.panel-items {
+    display: flex;
+    gap: 25px;
+}
+
+.panel-items a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+.heading {
+    font-size: 25px;
+    font-weight: bolder;
+    margin: 15px;
+
+}
+
+.gift-container {
+    margin: 50px;
+
+}
+
+.card-img {
+    display: flex;
+    gap: 15px;
+    justify-content: flex-start;
+
+}
+
+.card-img img {
+    margin-right: 15px;
+    object-fit: cover;
+}
+
+.card-section {
+    background-color: skyblue;
+    min-height: 350px;
+    border-radius: 8px;
+    margin: 15px;
+    overflow-x: auto;
+    /* width: 100%; */
+}
+
+.text h2 {
+    font-size: 20px;
+    font-weight: bold;
+
+}
+
+.text {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.text p {
+    color: #0f1111;
+    text-decoration: underline;
+}
+
+
+
+.cards {
+    height: 300px;
+    width: 330px;
+    background-color: #e2e5e7ee;
+    border-radius: 15px;
+    margin-left: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+
+
+
+}
+
+.product-container {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 10px;
+    width: 100%;
+}
+
+
+.nested img {
+    height: 220px;
+    width: 330px;
+    border-radius: 15px;
+
+}
+
+.card-text {
+    font-size: 19px;
+    margin-left: 5px;
+    margin-top: 5px;
+
+}
+
+
+
+.card-text-3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 19px;
+
+}
+
+
+.container-3 {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+.cards-2 {
+    height: 350px;
+    width: 350px;
+    background-color: rgb(199, 201, 201);
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    border-radius: 12px;
+
+}
+
+.nested-2 img {
+    width: 150px;
+    height: 150px;
+    margin-bottom: 15px;
+
+}
+
+.text-2 h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    font-size: 28px;
+
+
+}
+
+
+.card-img-8 {
+    display: flex;
+    gap: 25px;
+
+}
+
+.card-img-8 img {
+    max-width: 380px;
+    height: auto;
+}
+
+.gift-container {
+    margin-bottom: 15px;
+}
+
+.card-img-9 img {
+    height: auto;
+    width: 500px;
+    margin-top: 30px;
+    margin-right: 50px;
+}
+
+.card-img-10 img {
+    max-width: 1210px;
+    height: auto;
+    margin-top: 15px;
+}
+
+.container-0 {
+    gap: 45px;
+    display: flex;
+    margin-left: 20px;
+}
+
+.container-0 img {
+    width: 250px;
+    height: 250px;
+    border-radius: 5px;
+}
+
+.gift-container-00 {
+    margin-left: 85px;
+
+}
+
+.gift-container-99 {
+    display: flex;
+    margin-left: 65px;
+}
+
+.gift-container-88 {
+    display: flex;
+    justify-content: center;
+}
+
+
+
+.footer-container {
+    width: 100%;
+    height: 350px;
+    background: #232f3e;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 80px;
+
+
+}
+
+.list-text {
+    font-size: 16px;
+    margin: 5px 26px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+
+}
+
+.first-list ul li {
+    list-style: none;
+    line-height: 25px;
+    font-size: 14px;
+    color: #dddddd;
+
+}
+
+.second-list ul li {
+    list-style: none;
+    font-size: 14px;
+    color: #dddddd;
+    line-height: 25px;
+}
+
+.third-list ul li {
+    list-style: none;
+    font-size: 14px;
+    color: #dddddd;
+    line-height: 25px;
+}
+
+.fourth-list ul li {
+    list-style: none;
+    font-size: 14px;
+    color: #dddddd;
+    line-height: 25px;
+
+}
+
+.line-breaker {
+    width: 100%;
+    height: 1px;
+    background-color: #89757586;
+}
+
+.final-footer-content {
+    width: 100%;
+    height: 150px;
+    background: #232f3e;
+    color: white;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    align-items: center;
+}
+
+.footer-logo{
+     height: 50px;
+    width: 113px;
+}
+
+.footer-logo img{
+    height: 50px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.footer-text{
+    padding: 5px 0px;
+    
+}
+
+
+/* /* ==========================
+   RESPONSIVE DESIGN
+========================== */
